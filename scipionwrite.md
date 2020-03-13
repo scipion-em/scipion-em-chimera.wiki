@@ -1,4 +1,3 @@
-# Scipionwrite (aka scipionw)
 
 Writes any model (either atomic struct or 3D map) to disk, creates the corresponding object and save the session that may be recovered with **scipionrs**
 
