@@ -1,6 +1,5 @@
 # Command list:
 
-1. [scipionwrite](scipionwrite)
-1. Install the plug-in in scipion. (Developer's version) 
-   * download repository `git clone https://github.com/scipion-em/scipion-em-chimera.git`
-   * install `scipion installp -p path_to_scipion-em-chimera --devel` 
+1. [scipionwrite](scipionwrite): save model as scipion object
+1. [scipionss](scipionss): save chimera session
+1. [scipionrs](scipionrs): restore chimera session
