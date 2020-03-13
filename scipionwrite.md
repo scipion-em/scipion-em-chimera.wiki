@@ -18,4 +18,4 @@ example
 1.    scipionwrite #2.1 
 1.    scipionwrite #2
 
-[go to command list]()
+[go to command list](https://github.com/scipion-em/scipion-em-chimera/wiki)
